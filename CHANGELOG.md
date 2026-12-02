@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.15.2](https://github.com/kristiankunc/svs-core/compare/v0.15.1...v0.15.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update patch dependencies ([#580](https://github.com/kristiankunc/svs-core/issues/580)) ([f9471b9](https://github.com/kristiankunc/svs-core/commit/f9471b9e93949e149a79105adda3ac71f42d8687))
+
 ## [0.15.1](https://github.com/kristiankunc/svs-core/compare/v0.15.0...v0.15.1) (2026-11-26)
 
 
