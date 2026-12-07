@@ -46,7 +46,7 @@ repos:
         stages: [pre-commit]
 
   - repo: https://github.com/djlint/djlint
-    rev: v1.54.2
+    rev: v1.54.5
     hooks:
       - id: djlint
         stages: [pre-commit]
