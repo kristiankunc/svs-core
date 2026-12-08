@@ -27,7 +27,7 @@ Changelog = "https://github.com/kristiankunc/svs-core/blob/main/CHANGELOG.md"
 [project.optional-dependencies]
 dev = [
     "mypy==2.4.1",
-    "prek==0.5.11",
+    "prek==0.6.1",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
     "pytest-dotenv==0.5.2",
