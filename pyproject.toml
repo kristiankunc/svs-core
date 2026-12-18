@@ -12,10 +12,10 @@ dependencies = [
     "docker==7.2.0",
     "httpx==0.28.1",
     "pydantic==2.14.4",
-    "typer==0.29.3",
+    "typer==0.29.5",
     "Django==6.1.4",
     "dj_database_url==3.1.2",
-    "psycopg[binary]==3.3.9",
+    "psycopg[binary]==3.3.10",
 ]
 
 [project.urls]
@@ -32,13 +32,13 @@ dev = [
     "pytest-cov==7.1.0",
     "pytest-dotenv==0.5.2",
     "pytest_mock==3.17.0",
-    "ruff==0.17.6",
+    "ruff==0.17.8",
     "twine==7.0.0",
     "pytest-django==4.14.0",
     "pytest-xdist==3.9.0",
 ]
 docs = [
-    "zensical==0.1.5",
+    "zensical==0.1.7",
     "mkdocstrings[python]==1.0.8",
     "mkdocs-awesome-nav==3.3.0",
     "mkdocs-pdf==0.1.2",
