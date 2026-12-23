@@ -169,6 +169,10 @@ jobs:
         run: |
           ENVIRONMENT=testing python docs/compile-cli.py
 
+      - name: Compile typst docs
+        run: |
+          docker run --rm -v ${{ github.workspace }}:/workspace ghcr.io/typst/typst:latest compile --input type=soc /workspace/fancy-docs/main.typ /workspace/docs/main.pdf
+
       - name: Build docs
         run: |
           zensical build --strict
